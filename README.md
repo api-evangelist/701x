@@ -295,32 +295,44 @@ Model Context Protocol servers that expose the API to agents.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [701X Api V1 Overlay](https://apis.io/overlays/701x/701x-api-v1-overlay/)
+- [701x Api V1 Overlay](https://apis.io/overlays/701x/701x-api-v1-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [701x API Rules](https://apis.io/rules/701x/701x-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [701X Authentication](https://apis.io/security/701x/701x-authentication/)
-- [701X Domain Security](https://apis.io/security/701x/701x-domain-security/)
+- [701x Authentication](https://apis.io/security/701x/701x-authentication/)
+- [701x Domain Security](https://apis.io/security/701x/701x-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [701X Scopes](https://apis.io/scopes/701x/701x-scopes/)
+- [701x Scopes](https://apis.io/scopes/701x/701x-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [701X Plans Pricing](https://apis.io/plans/701x/701x-plans-pricing/)
+- [701x Plans Pricing](https://apis.io/plans/701x/701x-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [701X Rate Limits](https://apis.io/rate-limits/701x/701x-rate-limits/)
+- [701x Rate Limits](https://apis.io/rate-limits/701x/701x-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [701x Finops](https://apis.io/finops/701x/701x-finops/)
 
 ## Where to find this API
 
@@ -337,18 +349,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.6** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 40.4 |
-| Contract governance | 18.2 |
+| Contract quality | 44.7 |
+| Contract governance | 31.8 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 39.9 |
-| Access clarity | 34.2 |
+| Access clarity | 42.6 |
 
-**Agent readiness 35.5** — agent-ready
+**Agent readiness 34.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -373,8 +385,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 32.8** — Health
+**Regulatory alignment 28.1** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/701x/](https://apis.io/providers/701x/).
 
